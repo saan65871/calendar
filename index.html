@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Economic Calendar</title>
+  <title>증시 캘린더</title>
   <style>
     body {
       margin: 0;
@@ -34,22 +34,22 @@
 <body>
 
   <div class="card">
-    <div class="label">증시 캘린더</div>
+    <div class="label">증시 캘린더 (한국 + 미국, 중요도 3)</div>
 
     <div class="tradingview-widget-container">
       <div class="tradingview-widget-container__widget"></div>
       <script type="text/javascript"
         src="https://s3.tradingview.com/external-embedding/embed-widget-events.js"
         async>
-        {
-          "colorTheme": "light",
-          "isTransparent": false,
-          "width": "100%",
-          "height": 700,
-          "locale": "kr",
-          "importanceFilter": "-1,0,1",
-          "countryFilter": "us"
-        }
+      {
+        "colorTheme": "light",
+        "isTransparent": false,
+        "width": "100%",
+        "height": 700,
+        "locale": "kr",
+        "importanceFilter": "3",      // 중요도 3만
+        "countryFilter": "kr,us"      // 한국 + 미국 뉴스
+      }
       </script>
     </div>
   </div>
